@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hubzy Assets Generator</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="container">
+        <h1>Hubzy Assets Generator</h1>
+        <p class="subtitle">Envie um logo e gere todos os tamanhos de uso de uma vez.</p>
+
+        <div id="dropzone" class="dropzone">
+            <p id="dropzone-text">Arraste o logo aqui ou clique para selecionar</p>
+            <input type="file" id="file-input" accept="image/*" hidden />
+        </div>
+
+        <div class="actions">
+            <button id="generate-btn" disabled>Gerar</button>
+            <button id="download-btn" disabled>Baixar tudo (.zip)</button>
+        </div>
+
+        <p id="status"></p>
+
+        <div id="grid" class="grid"></div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
